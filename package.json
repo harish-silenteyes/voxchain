@@ -1,0 +1,17 @@
+{
+    "name": "voxchain",
+    "version": "2.1.0",
+    "description": "Plug-and-play demonstration of a decentralized calling platform",
+    "main": "server.js",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "express": "^4.18.2",
+      "socket.io": "^4.6.1",
+      "cors": "^2.8.5",
+      "body-parser": "^1.20.2",
+      "crypto-js": "^4.1.1"
+    }
+  }
+  
